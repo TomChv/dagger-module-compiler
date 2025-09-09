@@ -1,0 +1,7 @@
+{
+  "name": "module-compiler",
+  "engineVersion": "v0.18.18-010101000000-dev-c378ef74b4ac",
+  "sdk": {
+    "source": "go"
+  }
+}
